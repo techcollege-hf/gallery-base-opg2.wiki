@@ -28,6 +28,7 @@
 
 ### initApp()
     kræver ikke nogle parametre
+    kaldes fra eventlistner der lytter på page load.
     starter hentning af data. 
     finder det tag voress app skal leve i. kaldet app og sætter myApp til det fundende element
     kalder createLoadingScreen uden parametre
