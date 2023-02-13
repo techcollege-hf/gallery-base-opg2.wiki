@@ -1,0 +1,1 @@
+Allie functioned beskrevet
