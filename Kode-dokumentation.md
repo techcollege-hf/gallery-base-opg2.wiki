@@ -4,19 +4,22 @@
 
    ### let myData
        variabel der skal indeholde det data vi bygger vores galleri udfra. format array med data objekter
-       hvert data objekt indeholder følgende properties: name, picture, description og shortDescription. er som default sat til null da data ikke 
+       hvert data objekt indeholder følgende properties: name, picture, description og shortDescription.
+       Er som default sat til null da data ikke 
        eksistere ved app start.
        eks:
             {
             name: 'Haj',
             picture: 'assets/img/great-white.jpg',
-            description: 'Carcharodon carcharias, også kendt som en hvidhaj eller great white haj, er en stor rovdyr, der lever i kystfarvande...',
+            description: 'Carcharodon carcharias, også kendt som en hvidhaj eller great white haj,
+            er en stor rovdyr, der lever i kystfarvande...',
             shortDescription: 'Carcharodon carcharias, også kendt som en hvidhaj.'
             }
   
 
 ### let myApp
-    variable der indeholder reference til det DOM element vores app skal bygges i. er som default sat til null da elementet måske ikke 
+    variable der indeholder reference til det DOM element vores app skal bygges i.
+    Er som default sat til null da elementet måske ikke 
     eksistere ved app start. 
 
 
@@ -60,8 +63,10 @@
      byg DOM elementer, som er semantisk korrekte i forhold til HTML 5 udfra data fra myAnimalData.
 
  ### fetchData
-     funktion der simulerer hentning af data fra ekstern API. den forsikker data retur med det antal milli sekunder der er defineret i myLoadTime.
-     efter ent ventetid kaldes funktionen initGallery med et parameter som indeholder formateret data som beskrevet i afsnittet om  myData variablen 
+     funktion der simulerer hentning af data fra ekstern API. den forsikker data retur
+     med det antal milli sekunder der er defineret i myLoadTime.
+     efter ent ventetid kaldes funktionen initGallery med et parameter som indeholder formateret
+     data som beskrevet i afsnittet om  myData variablen 
      øverst på denne side.
 
      **DENNE FUNKTION ER EN SERVICE FUNKTION, DER SIMULERER API KALD. DEN MÅ IKKE ÆNDRES**
